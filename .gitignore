@@ -1,0 +1,42 @@
+# Node deps
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+lib/
+.vite/
+.esbuild/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Testing / coverage
+coverage/
+.vitest/
+.nyc_output/
+
+# Environment
+.env
+.env.local
+.env.*.local
+.env.* 
+
+# TypeScript
+*.tsbuildinfo
+
+# Editor / OS
+.vscode/
+.idea/
+*.sublime-*
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc caches
+.cache
+.pnp.*
